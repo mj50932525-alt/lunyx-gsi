@@ -1,0 +1,6 @@
+{
+  "name": "Lunyx GSI",
+  "description": "Tactical CS2 Spectator GSI visualizer, project studio, and one-tap C++17 DirectX 11 / Dear ImGui CMake ZIP packager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

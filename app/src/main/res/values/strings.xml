@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Lunyx GSI</string>
+    <string name="tab_preview">Tactical</string>
+    <string name="tab_files">Project</string>
+    <string name="tab_build">Export</string>
+    <string name="cd_toggle_controls">Toggle control panel (F8)</string>
+    <string name="cd_toggle_listener">Toggle local HTTP GSI listener</string>
+    <string name="cd_copy_code">Copy file contents</string>
+    <string name="cd_close_viewer">Close code viewer</string>
+    <string name="cd_share_zip">Share project ZIP</string>
+    <string name="cd_save_zip">Save project ZIP</string>
+</resources>
